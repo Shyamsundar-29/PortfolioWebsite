@@ -1,0 +1,10 @@
+.project-content h2 { margin-bottom: 10px; }
+.project-summary {
+  margin: 0 0 18px !important;
+  color: #a9a2b0 !important;
+  font: 13px/1.5 Outfit, Arial, sans-serif !important;
+  letter-spacing: 0 !important;
+}
+.project-links { display: flex; gap: 16px; align-items: center; }
+.card-link:hover { color: #d8baff; }
+.live-link { color: #d5b4ff; }
